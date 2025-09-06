@@ -1,0 +1,3 @@
+huggingface : https://huggingface.co/spaces/hafizalfariz/ford-escape-nlp-ann
+full dataset: https://drive.google.com/drive/folders/1YZejlg_LQRqe3eu8w63u8aWyLP8MEpF2?usp=drive_link
+
